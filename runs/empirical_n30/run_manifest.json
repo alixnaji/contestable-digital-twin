@@ -1,0 +1,61 @@
+{
+ "config": {
+  "seed": 42,
+  "days": 14,
+  "cadence_min": 30.0,
+  "dis_day": 5.0,
+  "reps": 10,
+  "rep_seed0": 31000,
+  "tune_seed0": 200000,
+  "tune_reps": 8,
+  "delta_cue": 0.5,
+  "dprime_lo": 0.8,
+  "dprime_hi": 2.5,
+  "dprime_sweep": [
+   0.8,
+   1.3,
+   1.8,
+   2.5
+  ],
+  "sweep_agents": 10,
+  "sweep_reps": 25,
+  "be_sigma": [
+   0.05,
+   0.1,
+   0.2,
+   0.35,
+   0.55,
+   0.8
+  ],
+  "be_bias": [
+   0.0,
+   0.1,
+   0.2,
+   0.3,
+   0.4
+  ],
+  "be_reps": 6,
+  "prcc_samples": 150,
+  "prcc_reps": 3,
+  "prcc_boot": 300,
+  "stress_days": 60,
+  "stress_agents": 8,
+  "stress_reps": 15,
+  "n_jobs": 6,
+  "quick": false
+ },
+ "tuned_manual": {
+  "frac": 1.0,
+  "thr": 1.2,
+  "boundary": []
+ },
+ "n_empirical": 30,
+ "empirical_panel_sha256": "fbab6ee70c58f17dd5b9854bf5edcd3e8f220193f2bf52353e4585c613015a04",
+ "participants_csv_sha256": "b5b0ec923bba419c03643d803e999e8abaa4348753ddafb3a366841092648891",
+ "trials_csv_sha256": "28e322e175fcee755343b517711ec8fb1523e0ea6e3dd5d3b63f7342eb3f1438",
+ "script_sha256": "dfc8dfe47ffba6e180447f6d8dc1f9d10be143f5ca514f2197cc8978918ab6d8",
+ "model_sha256": "2d577a76f54b4e6a395835b6e2298d415574482cf71f74a9b18d53469feda222",
+ "v1_p_invariance_max_unique": 1,
+ "python": "3.13.1",
+ "elapsed_s": 212.5
+}

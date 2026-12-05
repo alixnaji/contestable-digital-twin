@@ -1,0 +1,16 @@
+outcome,chi2,p,df
+good,39.9286,0.0,2.0
+unmet,39.9286,0.0,2.0
+scrap_frac,42.0714,0.0,2.0
+failures,41.6697,0.0,2.0
+hit_rate,20.129,4.3e-05,2.0
+tlx_global,44.6429,0.0,2.0
+wdq_mean,50.6429,0.0,2.0
+pm_count,50.4906,0.0,2.0
+repair_h,42.0714,0.0,2.0
+fa_rate,49.1429,0.0,2.0
+W_mean,46.5714,0.0,2.0
+kwh_per_good,38.0,0.0,2.0
+kss,2.3964,0.301737,2.0
+confidence,3.1532,0.206681,2.0
+trust_jian,,,

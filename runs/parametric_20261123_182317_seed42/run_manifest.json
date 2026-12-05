@@ -1,0 +1,20 @@
+{
+  "run_id": "parametric_20261123_182317_seed42",
+  "run_type": "parametric_baseline",
+  "created_utc": "2026-11-23T14:53:26.719584+00:00",
+  "code_commit": "unknown",
+  "panel_seed": 42,
+  "panel_sha256": "0520f7a366f02c8dce8ca43c0157b5e138b3d9d2a7ada1c5e33a456d1de38fa3",
+  "scenario_base_seeds": {
+    "0": 31000,
+    "1": 31100,
+    "2": 31200
+  },
+  "disruption_kind": "regime",
+  "disruption_day": 2,
+  "days": 4,
+  "epoch_min": 180.0,
+  "llm_backbone": "none (parametric only)",
+  "prompt_hashes": {},
+  "note": "Not human-subject data."
+}

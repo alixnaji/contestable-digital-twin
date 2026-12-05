@@ -1,0 +1,6 @@
+check,value,criterion,status
+V1 P outcomes independent of operator parameters,max distinct values = 1,== 1,PASS
+V2 C with contest_propensity=0 reproduces P,8 paired runs,all equal,PASS
+V3 trait fidelity: d' trait vs empirical d' (cue-only manual),rho=0.419 (n=28),rho > 0,PASS
+V4 D2w_regime_weak raises P failures,"+1.10 [0.18, 2.02]",CI excludes 0 (positive),PASS
+V4 D2_regime_strong raises P failures,"+6.90 [5.62, 8.18]",CI excludes 0 (positive),PASS

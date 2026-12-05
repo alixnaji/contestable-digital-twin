@@ -1,0 +1,46 @@
+{
+  "A_trait_fidelity_d_floor_vs_hit_rate": {
+    "n_agents": 16,
+    "rho": 0.355,
+    "p": 0.1769,
+    "ok": true,
+    "note": "Expected positive; higher d_floor \u2192 lower cue noise \u2192 higher hit rate"
+  },
+  "B_tlx_global": {
+    "panel_mean": 43.29,
+    "panel_sd": 8.42,
+    "published_range": [
+      38,
+      76
+    ],
+    "published_sd_min": 8.0,
+    "ok_mean": true,
+    "ok_sd": true,
+    "ok": true,
+    "note": "PLACEHOLDER thresholds; freeze before pre-registration"
+  },
+  "B_kss": {
+    "panel_mean": 6.69,
+    "published_range_daytime": [
+      3.0,
+      6.0
+    ],
+    "ok": true,
+    "note": "Daytime norm 3-4; shift-work night ~7; placeholder"
+  },
+  "C_tlx_icc_across_agents": {
+    "icc": 0.186,
+    "ok": true,
+    "note": "High ICC = collapsed between-agent variance (LLM homogeneity risk). Placeholder threshold 0.70."
+  },
+  "C_heaping_rsme": {
+    "note": "Heaping check applies only to LLM run; skipped for parametric baseline.",
+    "ok": true
+  },
+  "D_control_decision_counts": {
+    "P_total_hits": 67,
+    "C_total_hits": 83,
+    "note": "Full contesting enabled in this run; use --no-contest flag for C=P check.",
+    "ok": true
+  }
+}

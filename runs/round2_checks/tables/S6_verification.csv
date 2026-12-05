@@ -1,0 +1,4 @@
+check,value,criterion,status
+V5 Flow conservation (released == good + scrap + WIP),max |diff| = 0 (5 runs),== 0,PASS
+"V6 Weibull RTF mean pieces/failure (60d, 5 runs)",emp=564.7 vs exp=550.5 (err=2.6%),err < 5%,PASS
+V7 Warm-up check: C-P good/day (full 14d vs excl. 3d warm-up),full=-6.03/d vs trim=-6.24/d,same sign & magnitude,INFO

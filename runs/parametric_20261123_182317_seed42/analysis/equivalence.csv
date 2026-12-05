@@ -1,0 +1,11 @@
+outcome,contrast,margin,p_tost
+good,C-P,20.0,0.730691
+good,C-M,20.0,1.0
+unmet,C-P,15.0,0.829056
+unmet,C-M,15.0,1.0
+failures,C-P,1.5,0.000701
+failures,C-M,1.5,1.0
+tlx_global,C-P,5.0,0.928503
+tlx_global,C-M,5.0,0.919911
+wdq_mean,C-P,0.3,1.0
+wdq_mean,C-M,0.3,0.979099

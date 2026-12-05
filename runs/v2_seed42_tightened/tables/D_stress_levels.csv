@@ -1,0 +1,17 @@
+scenario,regime,good,failures,pm_count,unmet
+ageing equipment (-25% life),C,20512.27,34.42,215.19,491.02
+ageing equipment (-25% life),M,19618.2,15.56,576.32,1381.8
+ageing equipment (-25% life),M0,16551.93,2.37,1354.28,4448.07
+ageing equipment (-25% life),P,20985.13,21.0,242.93,102.4
+baseline,C,21457.9,17.15,183.99,1.36
+baseline,M,20219.16,8.1,525.45,848.9
+baseline,M0,16868.07,1.27,1293.06,4131.93
+baseline,P,21741.27,8.93,201.0,0.0
+operator skill erosion (cue noise x1.5),C,21471.12,17.24,183.41,3.45
+operator skill erosion (cue noise x1.5),M,18136.01,4.25,982.44,2899.32
+operator skill erosion (cue noise x1.5),M0,14598.37,1.23,1846.08,6401.63
+operator skill erosion (cue noise x1.5),P,21741.27,8.93,201.0,0.0
+twin model drift (+0.20 bias),C,19304.67,75.44,80.23,1695.33
+twin model drift (+0.20 bias),M,20219.16,8.1,525.45,848.9
+twin model drift (+0.20 bias),M0,16868.07,1.27,1293.06,4131.93
+twin model drift (+0.20 bias),P,19655.47,67.07,94.07,1344.53
