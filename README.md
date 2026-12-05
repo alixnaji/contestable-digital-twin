@@ -13,7 +13,7 @@ The repository reproduces every table and figure in the article from the shipped
 | `ccsim/` | Four-station discrete-event production-line simulator, twin regimes (P, C, M), disruptions, calibration and analysis helpers |
 | `synthops/` | Synthetic operator panel and the scripts that run each study stage (see run order) |
 | `CDT_trials_all.csv` | Trial-level records of the 30-practitioner experiment (de-identified) |
-| `CDT_participants_all.csv` | Per-practitioner ratings and session data (de-identified, no personal identifiers) |
+| `CDT_data.csv` | Per-practitioner ratings and session data (de-identified, no personal identifiers) |
 | `CDT_device_all.json` | Device and display information for the experiment sessions |
 | `audit_empirical.py` | Independent re-computation of the empirical parameters from the raw files |
 | `make_new_figs.py` | Figures 7 and 8 |
