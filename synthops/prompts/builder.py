@@ -672,7 +672,7 @@ Respond in this exact JSON format:
 def render_for_playground(prompt: dict) -> str:
     """
     Format a prompt dict as a plain-text block for manual copy-paste
-    into the Google AI Studio playground (Gemini 4 Neon).
+    into the target LLM.
     """
     sep = "=" * 60
     return (

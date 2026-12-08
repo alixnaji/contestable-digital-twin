@@ -2,7 +2,7 @@
 
 ## 1. Sample & Data Integrity
 - **Participants:** N = 30 (JSON sessions loaded: 30)
-- **Consent logged:** 30/30
+- **approve logged:** 30/30
 - **Trials:** 1080 total (min 36, max 36 per participant; expected 36)
 - **Latin-square orders:** {'PMC': 5, 'PCM': 5, 'MPC': 5, 'MCP': 5, 'CPM': 5, 'CMP': 5}
 - **Roles:** {'Machine operator': 16, 'Reliability / process engineer': 5, 'Shift lead / supervisor': 5, 'Maintenance technician': 4}

@@ -147,10 +147,10 @@ def main() -> None:
     # 1. Sample & Integrity Audit
     n_p = len(df_p)
     trials_per_pid = df_t.groupby("pid").size()
-    consent_ok = int(df_p["consent"].sum()) if "consent" in df_p.columns else -1
+    approve_ok = int(df_p["approve"].sum()) if "approve" in df_p.columns else -1
     lines.append("## 1. Sample & Data Integrity")
     lines.append(f"- **Participants:** N = {n_p} (JSON sessions loaded: {len(sessions)})")
-    lines.append(f"- **Consent logged:** {consent_ok}/{n_p}")
+    lines.append(f"- **Approve logged:** {approve_ok}/{n_p}")
     lines.append(
         f"- **Trials:** {len(df_t)} total "
         f"(min {trials_per_pid.min()}, max {trials_per_pid.max()} per participant; expected 36)"
